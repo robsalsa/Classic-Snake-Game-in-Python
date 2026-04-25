@@ -24,7 +24,7 @@ snake_head.direction = "Stop"
 
 # ── Apple ─────────────────────────────────────────────────────
 apple = turt.Turtle()
-apple.shape(random.choice(["square", "circle", "triangle"]))
+apple.shape("square")
 apple.color(random.choice(["red", "blue", "orange"]))
 apple.penup()
 apple.goto(random.randint(-13, 13) * step_size,
